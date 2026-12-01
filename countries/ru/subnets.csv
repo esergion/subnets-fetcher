@@ -529,7 +529,6 @@ ASN,subnet,name
 0,130.49.215.0/24,Aleksandr Valerevich Mokhonko
 0,130.193.73.0/24,Vladimir Dmitriev
 0,131.117.216.0/21,INEWS LLC
-0,137.22.153.0/24,
 0,137.22.154.0/23,
 0,137.22.159.0/24,
 0,139.28.72.0/22,Sysoev Aleksey Anatolevich
@@ -4393,6 +4392,7 @@ ASN,subnet,name
 9078,91.223.120.0/24,SIBIS-AS Sibirskie Innovacionnye Sistemy Ltd
 9107,91.199.149.0/24,ios-net Adman LLC
 9107,91.227.68.0/24,ios-net Adman LLC
+9107,137.22.153.0/24,ios-net Adman LLC
 9107,168.113.162.0/24,ios-net Adman LLC
 9107,185.133.40.0/22,ios-net Adman LLC
 9107,185.135.80.0/22,ios-net Adman LLC
@@ -12256,7 +12256,6 @@ ASN,subnet,name
 199634,2a02:d840::/29,ESKNET Yedinaya Setevaya Kompaniya Ltd
 199635,185.8.216.0/22,"NEXTTELL-MOSCOW-AS LLC ""NextTell'"
 199635,2a03:3e40::/32,"NEXTTELL-MOSCOW-AS LLC ""NextTell'"
-199664,195.62.60.0/24,weareway WEAREWAY LTD
 199664,2001:67c:c50::/48,weareway WEAREWAY LTD
 199668,138.16.144.0/21,Bureau1440-AS Bureau 1440 LLC
 199668,195.96.40.0/21,Bureau1440-AS Bureau 1440 LLC
