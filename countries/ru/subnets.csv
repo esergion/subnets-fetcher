@@ -527,13 +527,17 @@ ASN,subnet,name
 0,130.49.212.0/23,"LLC ""Internet Tehnologii"""
 0,130.49.214.0/24,Aleksandr Valerevich Mokhonko
 0,130.49.215.0/24,Aleksandr Valerevich Mokhonko
+0,130.78.192.0/20,Andrei Zaitsev
+0,130.78.208.0/21,Andrei Zaitsev
+0,130.78.248.0/21,Andrei Zaitsev
 0,130.193.73.0/24,Vladimir Dmitriev
 0,131.117.216.0/21,INEWS LLC
 0,137.22.154.0/23,
 0,137.22.159.0/24,
 0,139.28.72.0/22,Sysoev Aleksey Anatolevich
 0,139.28.168.0/22,VVT LLC
-0,140.225.112.0/20,
+0,140.225.112.0/20,Andrei Zaitsev
+0,140.225.176.0/20,Andrei Zaitsev
 0,141.98.233.0/24,Quasar LLC
 0,141.98.234.0/23,Quasar LLC
 0,141.105.64.0/21,LLC IT BASIS
@@ -6184,7 +6188,6 @@ ASN,subnet,name
 34322,217.199.248.0/22,VIKMASTER-AS VIK Master Ltd.
 34322,217.199.252.0/23,VIKMASTER-AS VIK Master Ltd.
 34322,217.199.254.0/24,VIKMASTER-AS VIK Master Ltd.
-34327,2a06:aac0::/29,"E-PUBLISH JSC ""E-Publish"""
 34329,91.201.238.0/24,OMZIT-AS OMZ-IT LLC
 34329,2001:67c:2b4::/48,OMZIT-AS OMZ-IT LLC
 34389,193.43.127.0/24,"SIBGENKO ""Siberian generating company"" Limited liability company"
@@ -9330,7 +9333,7 @@ ASN,subnet,name
 49400,188.94.88.0/21,PAGEMASTER-AS PageMaster Ltd
 49403,93.157.168.0/21,AVK-WELLCOM-AS AVK-Wellcom Ltd.
 49403,178.218.112.0/20,AVK-WELLCOM-AS AVK-Wellcom Ltd.
-49404,193.169.52.0/23,RVS Russian Servers Limited
+49404,193.169.52.0/23,RVS TEZITON LLC
 49426,188.94.160.0/21,LINTECSAS1-AS LInTeCS ltd (Laboratory of Information Technologies and Computer Systems)
 49444,91.212.248.0/24,LUTACOM-AS Lutacom LLC
 49444,91.225.88.0/22,LUTACOM-AS Lutacom LLC
@@ -11209,10 +11212,10 @@ ASN,subnet,name
 59603,81.161.114.0/24,"Kamchatka-AS Regional state independent organization ""The information and techonological center of Kamchatka"""
 59604,91.244.183.0/24,INFOTECS-AS InfoTeCS JSC
 59614,91.245.210.0/23,URALMICRO-AS Uralmicro Ltd
-59616,91.246.0.0/22,BAIKAL-TELEPORT-AS Baikal Teleport Ltd
-59616,193.106.0.0/23,BAIKAL-TELEPORT-AS Baikal Teleport Ltd
-59616,193.106.2.0/24,BAIKAL-TELEPORT-AS Baikal Teleport Ltd
-59616,193.169.0.0/23,BAIKAL-TELEPORT-AS Baikal Teleport Ltd
+59616,91.246.0.0/22,BAIKAL-TELEPORT-AS Baikal Teleport LLC
+59616,193.106.0.0/23,BAIKAL-TELEPORT-AS Baikal Teleport LLC
+59616,193.106.2.0/24,BAIKAL-TELEPORT-AS Baikal Teleport LLC
+59616,193.169.0.0/23,BAIKAL-TELEPORT-AS Baikal Teleport LLC
 59627,91.230.60.0/23,DOCKER-RU-AS Docker LTD
 59627,185.40.152.0/23,DOCKER-RU-AS Docker LTD
 59627,2a04:8581::/32,DOCKER-RU-AS Docker LTD
@@ -12149,6 +12152,7 @@ ASN,subnet,name
 198770,85.92.118.0/24,Virtuaalinfra-AS Virtual infrastructures Ltd.
 198770,111.88.132.0/23,Virtuaalinfra-AS Virtual infrastructures Ltd.
 198770,111.88.134.0/23,Virtuaalinfra-AS Virtual infrastructures Ltd.
+198770,115.186.6.0/23,Virtuaalinfra-AS Virtual infrastructures Ltd.
 198770,128.0.66.0/23,Virtuaalinfra-AS Virtual infrastructures Ltd.
 198770,141.101.204.0/24,Virtuaalinfra-AS Virtual infrastructures Ltd.
 198770,141.101.228.0/24,Virtuaalinfra-AS Virtual infrastructures Ltd.
