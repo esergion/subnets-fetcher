@@ -578,7 +578,7 @@ ASN,subnet,name
 0,168.113.161.0/24,
 0,168.113.163.0/24,
 0,168.113.214.0/23,"LLC ""Internet Tehnologii"""
-0,168.113.244.0/22,
+0,168.113.244.0/22,Medvedev Vladislav Olegovich
 0,171.22.242.0/24,"LLC ""STORM LABS"""
 0,176.12.64.0/21,JSC Datacenter
 0,176.12.72.0/21,JSC Datacenter
@@ -930,7 +930,6 @@ ASN,subnet,name
 0,194.35.44.0/22,Safe City JSC
 0,194.36.16.0/24,
 0,194.38.8.0/22,Park-Web LLC
-0,194.39.249.0/24,Cypher Ltd
 0,194.49.50.0/24,
 0,194.49.127.0/24,
 0,194.50.104.0/24,
@@ -1180,7 +1179,6 @@ ASN,subnet,name
 0,2a05:540::/29,"LLC ""Internet Tehnologii"""
 0,2a05:b80::/29,LLC IT BASIS
 0,2a05:1e40::/29,Auction LLC
-0,2a05:2dc0::/29,Cypher Ltd
 0,2a05:5940::/29,Internet Hosting LLC
 0,2a05:6840::/29,ANTARES LLC
 0,2a05:8e80::/29,Alex Group LLC
@@ -7233,6 +7231,8 @@ ASN,subnet,name
 42007,94.231.221.0/24,BIG-AS Perviy TSOD LLC
 42007,94.231.222.0/23,BIG-AS Perviy TSOD LLC
 42007,94.247.137.0/24,BIG-AS Perviy TSOD LLC
+42007,137.44.192.0/20,BIG-AS Perviy TSOD LLC
+42007,137.44.208.0/21,BIG-AS Perviy TSOD LLC
 42007,141.98.168.0/22,BIG-AS Perviy TSOD LLC
 42007,146.19.78.0/24,BIG-AS Perviy TSOD LLC
 42007,146.19.84.0/24,BIG-AS Perviy TSOD LLC
@@ -13006,7 +13006,8 @@ ASN,subnet,name
 207909,195.93.160.0/23,LUGOVOE Nikolai Anatolievich Andreenkov
 207967,2a11:bcc0::/29,IPOCEAN Nadezhda Mamaeva
 207979,45.133.243.0/24,ru_apex Dmitry Zhmurco
-207979,2a09:9f00::/29,ru_apex Dmitry Zhmurco
+207979,194.39.249.0/24,ru_apex Dmitry Zhmurco
+207979,2a05:2dc0::/29,ru_apex Dmitry Zhmurco
 207984,91.234.116.0/22,AS-CRAZYPANDA Crazy Panda Rus Ltd.
 207986,2001:67c:a5c::/48,OZON-BANK-AS LLC OZON BANK
 208003,2001:678:b40::/48,EMTIA-LINK Tsyapa Oleg Anatolyevich
@@ -13656,7 +13657,6 @@ ASN,subnet,name
 215634,31.129.123.0/24,TRINFICO TRINFICO Holdings JSC
 215688,31.128.62.0/24,MODUM-AS MODUM-TRANS LLC
 215705,193.37.36.0/24,MRIYA-LCC Maria Sergienko
-215705,2a13:4040::/29,MRIYA-LCC Maria Sergienko
 215721,2001:678:414::/48,zn-as Zinchenko Natalya
 215805,2001:67c:2404::/48,CXNI-AS Maksim Denisov
 215818,31.128.61.0/24,B4Com B4Com Technologies LLC
