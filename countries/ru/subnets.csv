@@ -561,7 +561,7 @@ ASN,subnet,name
 0,146.19.233.0/24,Sysoev Aleksey Anatolevich
 0,146.19.234.0/24,Internet Technologies LLC
 0,147.78.8.0/22,OOO TeleMontag
-0,147.138.224.0/19,Andrei Zaitsev
+0,147.138.224.0/19,
 0,151.0.0.0/18,Vadim Druzev
 0,153.76.160.0/20,JSC Datacenter
 0,153.80.178.0/23,Mikhail Tonkonog
@@ -13005,9 +13005,9 @@ ASN,subnet,name
 207909,195.90.122.0/23,LUGOVOE Nikolai Anatolievich Andreenkov
 207909,195.93.160.0/23,LUGOVOE Nikolai Anatolievich Andreenkov
 207967,2a11:bcc0::/29,IPOCEAN Nadezhda Mamaeva
-207979,45.133.243.0/24,ru_apex Dmitry Zhmurco
-207979,194.39.249.0/24,ru_apex Dmitry Zhmurco
-207979,2a05:2dc0::/29,ru_apex Dmitry Zhmurco
+207979,45.133.243.0/24,ru_apex Cypher Ltd
+207979,194.39.249.0/24,ru_apex Cypher Ltd
+207979,2a05:2dc0::/29,ru_apex Cypher Ltd
 207984,91.234.116.0/22,AS-CRAZYPANDA Crazy Panda Rus Ltd.
 207986,2001:67c:a5c::/48,OZON-BANK-AS LLC OZON BANK
 208003,2001:678:b40::/48,EMTIA-LINK Tsyapa Oleg Anatolyevich
