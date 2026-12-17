@@ -561,7 +561,9 @@ ASN,subnet,name
 0,146.19.233.0/24,Sysoev Aleksey Anatolevich
 0,146.19.234.0/24,Internet Technologies LLC
 0,147.78.8.0/22,OOO TeleMontag
-0,147.138.224.0/19,
+0,147.138.228.0/22,Andrei Zaitsev
+0,147.138.232.0/21,Andrei Zaitsev
+0,147.138.240.0/20,Andrei Zaitsev
 0,151.0.0.0/18,Vadim Druzev
 0,153.76.160.0/20,JSC Datacenter
 0,153.80.178.0/23,Mikhail Tonkonog
@@ -716,7 +718,6 @@ ASN,subnet,name
 0,185.119.64.0/22,Delfin Telecom OOO
 0,185.120.56.0/22,LLC IT-service
 0,185.124.64.0/24,Navant LLC
-0,185.125.140.0/24,Kokunov Evgeny Andreevich
 0,185.126.84.0/22,"LLC ""Internet Tehnologii"""
 0,185.126.180.0/22,LLC IT-service
 0,185.130.212.0/22,LLC IT BASIS
@@ -1147,7 +1148,6 @@ ASN,subnet,name
 0,2a00:f160::/32,Clouds-NN LLC
 0,2a01:48a0::/32,Auction LLC
 0,2a01:55a0::/32,Open Joint-stock Company BystroBank
-0,2a01:e180::/29,Kokunov Evgeny Andreevich
 0,2a01:eac0::/29,DagNet LLC
 0,2a01:fc80::/29,"LLC ""Oblako.ru"""
 0,2a02:43c0::/32,Technosoft LLC
@@ -6451,6 +6451,7 @@ ASN,subnet,name
 35381,192.109.250.0/24,POLIGON-ISP Nikita Sergienko
 35381,192.109.253.0/24,POLIGON-ISP Nikita Sergienko
 35381,193.27.242.0/23,POLIGON-ISP Nikita Sergienko
+35381,193.37.36.0/24,POLIGON-ISP Nikita Sergienko
 35381,193.37.141.0/24,POLIGON-ISP Nikita Sergienko
 35381,193.47.166.0/24,POLIGON-ISP Nikita Sergienko
 35381,193.104.145.0/24,POLIGON-ISP Nikita Sergienko
@@ -12256,6 +12257,7 @@ ASN,subnet,name
 199599,86.110.216.0/22,"CIREX Telecom-Birzha, LLC"
 199599,89.20.60.0/22,"CIREX Telecom-Birzha, LLC"
 199599,91.194.212.0/23,"CIREX Telecom-Birzha, LLC"
+199599,147.138.224.0/22,"CIREX Telecom-Birzha, LLC"
 199599,185.9.228.0/22,"CIREX Telecom-Birzha, LLC"
 199599,185.35.7.0/24,"CIREX Telecom-Birzha, LLC"
 199599,185.79.116.0/22,"CIREX Telecom-Birzha, LLC"
@@ -13656,7 +13658,6 @@ ASN,subnet,name
 215457,2001:67c:1848::/48,DCS_LLC DCS LLC
 215634,31.129.123.0/24,TRINFICO TRINFICO Holdings JSC
 215688,31.128.62.0/24,MODUM-AS MODUM-TRANS LLC
-215705,193.37.36.0/24,MRIYA-LCC Maria Sergienko
 215721,2001:678:414::/48,zn-as Zinchenko Natalya
 215805,2001:67c:2404::/48,CXNI-AS Maksim Denisov
 215818,31.128.61.0/24,B4Com B4Com Technologies LLC
@@ -13682,6 +13683,8 @@ ASN,subnet,name
 216322,2a13:51c0::/29,Atomdata-inn-AS Atomdata-Innopolis JSC
 216363,185.94.182.0/24,istra-dot-net-as OOO Istra.net
 216363,2a13:c9c0::/32,istra-dot-net-as OOO Istra.net
+217786,185.125.140.0/24,Kokunov Evgeny Andreevich
+217786,2a01:e180::/29,Kokunov Evgeny Andreevich
 217874,153.80.163.0/24,NESTLE-AS Nestle Russia LLC
 217993,168.113.160.0/24,IDECO-AS Ideco LLC
 218070,2a0e:9540::/29,AGAT_ASN Agat JSC
