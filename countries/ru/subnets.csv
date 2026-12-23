@@ -271,6 +271,7 @@ ASN,subnet,name
 0,91.199.171.0/24,
 0,91.199.232.0/24,
 0,91.200.62.0/24,
+0,91.200.75.0/24,
 0,91.200.148.0/24,Quasar LLC
 0,91.200.150.0/23,Quasar LLC
 0,91.201.40.0/22,Internet-Hosting Ltd
@@ -567,7 +568,7 @@ ASN,subnet,name
 0,146.19.234.0/24,Internet Technologies LLC
 0,147.78.8.0/22,OOO TeleMontag
 0,147.138.228.0/22,Andrei Zaitsev
-0,147.138.232.0/21,Andrei Zaitsev
+0,147.138.232.0/21,
 0,147.138.240.0/20,Andrei Zaitsev
 0,151.0.0.0/18,Vadim Druzev
 0,153.76.160.0/20,JSC Datacenter
@@ -6798,6 +6799,8 @@ ASN,subnet,name
 39561,130.49.148.0/22,"AS-REGRU ""Domain names registrar REG.RU"", Ltd"
 39561,134.0.112.0/21,"AS-REGRU ""Domain names registrar REG.RU"", Ltd"
 39561,151.248.112.0/20,"AS-REGRU ""Domain names registrar REG.RU"", Ltd"
+39561,159.200.0.0/20,"AS-REGRU ""Domain names registrar REG.RU"", Ltd"
+39561,159.200.16.0/22,"AS-REGRU ""Domain names registrar REG.RU"", Ltd"
 39561,161.104.16.0/22,"AS-REGRU ""Domain names registrar REG.RU"", Ltd"
 39561,161.104.28.0/22,"AS-REGRU ""Domain names registrar REG.RU"", Ltd"
 39561,168.222.192.0/22,"AS-REGRU ""Domain names registrar REG.RU"", Ltd"
@@ -8596,7 +8599,8 @@ ASN,subnet,name
 48241,91.210.132.0/22,TTECH-AS Invest Mobile LLC
 48241,91.233.88.0/24,TTECH-AS Invest Mobile LLC
 48241,94.141.116.0/22,TTECH-AS Invest Mobile LLC
-48241,159.200.0.0/19,TTECH-AS Invest Mobile LLC
+48241,159.200.20.0/22,TTECH-AS Invest Mobile LLC
+48241,159.200.24.0/21,TTECH-AS Invest Mobile LLC
 48241,159.200.32.0/19,TTECH-AS Invest Mobile LLC
 48241,185.15.188.0/22,TTECH-AS Invest Mobile LLC
 48241,193.106.68.0/22,TTECH-AS Invest Mobile LLC
@@ -10794,6 +10798,7 @@ ASN,subnet,name
 57438,193.150.116.0/24,"KRASMED-AS Federal State Budgetary Educational Institution of Higher Education ""Krasnoyarsk State Medical University named after Professor V.F. Voino-Yasenetsky"" of the Ministry of Health of the Russian Federation"
 57449,193.150.117.0/24,"ARENTEL-AS LTD ""ARENTEL"""
 57451,91.232.34.0/24,TV-MEDIA-AS SITILAYN Ltd.
+57460,176.100.56.0/21,ASLINKNET Scherban Evgeniy Aleksandrovich
 57471,176.101.64.0/21,TRANS-INTERCOM-V-AS Orbita plus Vyazma Ltd.
 57487,91.90.212.0/22,MIXTELECOM-AS Advanced Solutions LLC
 57487,91.228.238.0/23,MIXTELECOM-AS Advanced Solutions LLC
