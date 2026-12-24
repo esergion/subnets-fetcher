@@ -504,6 +504,7 @@ ASN,subnet,name
 0,94.141.100.0/22,Anton Rashitovich Khalikov
 0,94.141.120.0/22,FS LLC
 0,94.158.220.0/24,
+0,94.187.208.0/20,"Mws Cloud, Limited Liability Company"
 0,94.198.216.0/21,Quasar LLC
 0,94.232.104.0/21,
 0,95.130.132.0/22,Company Skala LLC
@@ -567,10 +568,11 @@ ASN,subnet,name
 0,146.19.233.0/24,Sysoev Aleksey Anatolevich
 0,146.19.234.0/24,Internet Technologies LLC
 0,147.78.8.0/22,OOO TeleMontag
-0,147.138.228.0/22,Andrei Zaitsev
-0,147.138.232.0/21,
+0,147.138.228.0/22,
+0,147.138.236.0/22,Andrei Zaitsev
 0,147.138.240.0/20,Andrei Zaitsev
 0,151.0.0.0/18,Vadim Druzev
+0,152.228.110.0/23,
 0,153.76.160.0/20,JSC Datacenter
 0,153.80.178.0/23,Mikhail Tonkonog
 0,153.80.249.0/24,"LLC ""Internet Tehnologii"""
@@ -5661,6 +5663,8 @@ ASN,subnet,name
 29182,109.172.116.0/23,RU-JSCIOT JSC IOT
 29182,137.44.128.0/19,RU-JSCIOT JSC IOT
 29182,137.44.160.0/21,RU-JSCIOT JSC IOT
+29182,137.44.168.0/21,RU-JSCIOT JSC IOT
+29182,137.44.176.0/20,RU-JSCIOT JSC IOT
 29182,141.133.176.0/20,RU-JSCIOT JSC IOT
 29182,149.154.64.0/21,RU-JSCIOT JSC IOT
 29182,155.212.160.0/20,RU-JSCIOT JSC IOT
@@ -5750,6 +5754,7 @@ ASN,subnet,name
 29226,109.73.32.0/20,MASTERTEL-AS JSC Mastertel
 29226,130.49.156.0/22,MASTERTEL-AS JSC Mastertel
 29226,138.16.156.0/22,MASTERTEL-AS JSC Mastertel
+29226,147.138.232.0/22,MASTERTEL-AS JSC Mastertel
 29226,157.22.152.0/22,MASTERTEL-AS JSC Mastertel
 29226,157.228.80.0/22,MASTERTEL-AS JSC Mastertel
 29226,178.238.112.0/20,MASTERTEL-AS JSC Mastertel
@@ -10707,8 +10712,8 @@ ASN,subnet,name
 57108,91.230.191.0/24,ATLANTA-AS-1 Atlanta LLC
 57108,185.189.16.0/22,ATLANTA-AS-1 Atlanta LLC
 57108,2a0b:fe80::/29,ATLANTA-AS-1 Atlanta LLC
-57109,91.230.184.0/22,Zenline Pro-Revizor LLC.
-57109,2001:67c:720::/48,Zenline Pro-Revizor LLC.
+57109,91.230.184.0/22,Pro-Revizor Pro-Revizor LLC.
+57109,2001:67c:720::/48,Pro-Revizor Pro-Revizor LLC.
 57113,146.66.8.0/21,TVIPTEL-AS TVIPTEL LLC
 57113,185.214.56.0/22,TVIPTEL-AS TVIPTEL LLC
 57113,2a12:3780::/29,TVIPTEL-AS TVIPTEL LLC
@@ -12169,6 +12174,7 @@ ASN,subnet,name
 198770,62.113.62.0/23,Virtuaalinfra-AS Virtual infrastructures Ltd.
 198770,85.92.116.0/23,Virtuaalinfra-AS Virtual infrastructures Ltd.
 198770,85.92.118.0/24,Virtuaalinfra-AS Virtual infrastructures Ltd.
+198770,111.88.72.0/23,Virtuaalinfra-AS Virtual infrastructures Ltd.
 198770,111.88.132.0/23,Virtuaalinfra-AS Virtual infrastructures Ltd.
 198770,111.88.134.0/23,Virtuaalinfra-AS Virtual infrastructures Ltd.
 198770,115.186.6.0/23,Virtuaalinfra-AS Virtual infrastructures Ltd.
