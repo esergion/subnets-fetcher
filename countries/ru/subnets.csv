@@ -56,7 +56,7 @@ ASN,subnet,name
 0,45.10.216.0/22,JSC Datacenter
 0,45.10.244.0/22,Internet Development Fund
 0,45.11.112.0/22,"LLC ""KomTehCentr"""
-0,45.12.4.0/22,Skystark LLC
+0,45.12.4.0/22,Gleb Artamonov
 0,45.15.64.0/22,Ahost LLC
 0,45.66.12.0/22,JSC Datacenter
 0,45.66.250.0/23,Sysoev Aleksey Anatolevich
@@ -70,7 +70,7 @@ ASN,subnet,name
 0,45.86.39.0/24,Anton Rashitovich Khalikov
 0,45.86.86.0/24,VVT LLC
 0,45.86.180.0/22,Anton Rashitovich Khalikov
-0,45.87.104.0/22,Internet Hosting LLC
+0,45.87.104.0/22,Gleb Artamonov
 0,45.88.100.0/22,Yury Dolin
 0,45.89.190.0/24,Quasar LLC
 0,45.91.65.0/24,"LLC ""Internet Tehnologii"""
@@ -779,7 +779,7 @@ ASN,subnet,name
 0,185.236.20.0/23,"LLC ""Internet Tehnologii"""
 0,185.237.236.0/22,SeaTelecom Nord-West Ltd.
 0,185.238.88.0/22,Yury Dolin
-0,185.244.163.0/24,Skystark LLC
+0,185.244.163.0/24,Gleb Artamonov
 0,185.246.64.0/22,JSC Datacenter
 0,185.246.88.0/22,Servermall LLC
 0,185.246.216.0/22,Yury Dolin
