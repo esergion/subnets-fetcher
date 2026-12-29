@@ -564,8 +564,6 @@ ASN,subnet,name
 0,147.138.236.0/22,Andrei Zaitsev
 0,147.138.240.0/20,Andrei Zaitsev
 0,151.0.0.0/18,Vadim Druzev
-0,152.228.109.0/24,
-0,152.228.110.0/23,
 0,153.76.160.0/20,JSC Datacenter
 0,153.80.171.0/24,
 0,153.80.178.0/23,Mikhail Tonkonog
@@ -9769,6 +9767,7 @@ ASN,subnet,name
 49712,91.213.184.0/24,"TBM-AS JSC ""TBM"""
 49718,2a12:b780::/29,NTS-REAL-AS Nizhnevolzhskie Telecommunication Networks Real LLC
 49722,91.215.224.0/22,SP-LINE-AS SP Line Ltd
+49724,46.173.31.0/24,VAINAHTELECOM-AS JSC Vainah Telecom
 49724,91.215.220.0/22,VAINAHTELECOM-AS JSC Vainah Telecom
 49724,157.22.216.0/22,VAINAHTELECOM-AS JSC Vainah Telecom
 49724,188.0.160.0/19,VAINAHTELECOM-AS JSC Vainah Telecom
@@ -10129,7 +10128,6 @@ ASN,subnet,name
 50923,178.208.224.0/19,METRO-SET-AS Metroset Ltd.
 50923,185.3.68.0/22,METRO-SET-AS Metroset Ltd.
 50923,2a00:ae40::/32,METRO-SET-AS Metroset Ltd.
-50947,195.80.144.0/22,GNRU-AS Global Networks Telecom LLC
 50951,91.216.50.0/24,"ISR-Trans-AS LLC ""RAILGO"""
 50955,83.242.96.0/24,AHOST-AS Individual Entrepreneur Iugov Denis Sergeevich
 50966,45.159.0.0/22,INTERCOM-TECHNOLOGY LLC Intercom
@@ -10972,8 +10970,6 @@ ASN,subnet,name
 58037,2a05:4ec0::/29,"Masterra-AS ""Masterra.ru"" LLC"
 58042,91.238.228.0/22,Bonch State Educational Institution of Higher Vocational Education The Bonch-Bruevich Saint-Petersburg State University of Telecommunications
 58042,2001:67c:13f0::/48,Bonch State Educational Institution of Higher Vocational Education The Bonch-Bruevich Saint-Petersburg State University of Telecommunications
-58045,37.209.240.0/21,SPORTS-AS Sportivnye Novosti LLC
-58045,185.229.205.0/24,SPORTS-AS Sportivnye Novosti LLC
 58048,91.238.24.0/22,BEZHECK-AS Bezheckaya Internet Company ltd.
 58063,91.198.39.0/24,VSTU Voronezh State Technical University
 58072,91.238.10.0/23,ZENONLINE-AS Zenon-Region Ltd.
@@ -13054,6 +13050,7 @@ ASN,subnet,name
 208349,45.134.124.0/22,O2CLOUDRU O2 Cloud LLC
 208349,77.105.156.0/22,O2CLOUDRU O2 Cloud LLC
 208349,185.31.133.0/24,O2CLOUDRU O2 Cloud LLC
+208349,195.80.144.0/22,O2CLOUDRU O2 Cloud LLC
 208349,2a0e:7e40::/29,O2CLOUDRU O2 Cloud LLC
 208411,45.137.252.0/22,MEDLINX-AS MEDLINX Limited Liability Company
 208411,2a0e:b2c0::/29,MEDLINX-AS MEDLINX Limited Liability Company
@@ -13699,6 +13696,9 @@ ASN,subnet,name
 216322,2a13:51c0::/29,Atomdata-inn-AS Atomdata-Innopolis JSC
 216363,185.94.182.0/24,istra-dot-net-as OOO Istra.net
 216363,2a13:c9c0::/32,istra-dot-net-as OOO Istra.net
+217676,152.228.110.0/24,
+217680,152.228.111.0/24,
+217681,152.228.109.0/24,
 217786,185.125.140.0/24,FLYVPS Kokunov Evgeny Andreevich
 217786,2a01:e180::/29,FLYVPS Kokunov Evgeny Andreevich
 217874,153.80.163.0/24,NESTLE-AS Nestle Russia LLC
