@@ -560,7 +560,7 @@ ASN,subnet,name
 0,146.19.233.0/24,Sysoev Aleksey Anatolevich
 0,146.19.234.0/24,Internet Technologies LLC
 0,147.78.8.0/22,OOO TeleMontag
-0,147.138.230.0/23,
+0,147.138.230.0/24,Andrei Zaitsev
 0,147.138.236.0/22,Andrei Zaitsev
 0,147.138.240.0/20,Andrei Zaitsev
 0,151.0.0.0/18,Vadim Druzev
@@ -6210,6 +6210,7 @@ ASN,subnet,name
 34329,2001:67c:2b4::/48,OMZIT-AS OMZ-IT LLC
 34389,193.43.127.0/24,"SIBGENKO ""Siberian generating company"" Limited liability company"
 34389,195.246.118.0/23,"SIBGENKO ""Siberian generating company"" Limited liability company"
+34411,91.194.11.0/24,NETWORK Artem Zinoviev
 34411,2001:678:143c::/48,NETWORK Artem Zinoviev
 34434,80.246.16.0/21,RU-SCX-AS JSC Atlas-2
 34434,80.246.24.0/22,RU-SCX-AS JSC Atlas-2
@@ -10723,6 +10724,7 @@ ASN,subnet,name
 57123,31.130.192.0/21,Garant-AS OOO Garant
 57145,91.226.250.0/24,FOMS-AS Federal Compulsory Health Insurance Fund
 57153,91.230.252.0/23,ASTELESYSTEM TeleSystem LLC.
+57160,91.226.138.0/23,Golovin-AS Golovin Vadim Victorovich
 57181,31.133.200.0/21,ASRTK OOO RTK
 57181,91.228.96.0/22,ASRTK OOO RTK
 57191,185.103.132.0/22,ITB-AS LLC IT Business
@@ -13725,4 +13727,5 @@ ASN,subnet,name
 219216,2001:678:f7c::/48,TELECOMSTROYSERVICE-AS OOO TELECOMSTROYSERVICE
 219477,87.247.132.0/22,border-as-01 Alexey Andreevich Shantora
 219477,2a02:e700::/32,border-as-01 Alexey Andreevich Shantora
+219516,147.138.231.0/24,"IZI-AS Limited Liability Company ""IZI"""
 219516,2a02:fd40::/29,"IZI-AS Limited Liability Company ""IZI"""
